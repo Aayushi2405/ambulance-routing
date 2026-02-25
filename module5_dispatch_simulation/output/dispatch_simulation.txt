@@ -1,0 +1,1428 @@
+======================================================================
+       EMERGENCY DISPATCH SIMULATION REPORT
+======================================================================
+
+SUMMARY
+----------------------------------------
+  Total emergencies processed : 200
+  High-severity cases         : 64
+  Medium-severity cases        : 77
+  Low-severity cases           : 59
+
+AVERAGE ETA BY SEVERITY
+----------------------------------------
+  High     -> Avg ETA:   21.5 min  |  Avg Route:   28.7 km
+  Medium   -> Avg ETA:   31.1 min  |  Avg Route:   31.1 km
+  Low      -> Avg ETA:   48.5 min  |  Avg Route:   32.3 km
+
+PRIORITIZATION RULES
+----------------------------------------
+  Priority 1 (High)   -> Nearest Hospital, 80 km/h (lights & sirens)
+  Priority 2 (Medium) -> Available Ambulance, 60 km/h (priority driving)
+  Priority 3 (Low)    -> Waiting Queue, 40 km/h (normal traffic)
+  Records are sorted by priority, then by shortest ETA.
+
+DISPATCH DETAILS (sorted by priority & ETA)
+======================================================================
+  ID  169  |  Severity: High    |  Priority: 1
+         Patient  : (16.8444, 81.0166)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 2.44 km  @ 80 km/h
+         ETA      : 1.8 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   28  |  Severity: High    |  Priority: 1
+         Patient  : (16.3223, 80.4440)
+         Hospital : District Trauma Hospital
+         Route    : 4.58 km  @ 80 km/h
+         ETA      : 3.4 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  141  |  Severity: High    |  Priority: 1
+         Patient  : (16.4174, 80.5877)
+         Hospital : Government General Hospital
+         Route    : 5.54 km  @ 80 km/h
+         ETA      : 4.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  161  |  Severity: High    |  Priority: 1
+         Patient  : (16.3219, 80.4136)
+         Hospital : District Trauma Hospital
+         Route    : 7.61 km  @ 80 km/h
+         ETA      : 5.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  142  |  Severity: High    |  Priority: 1
+         Patient  : (16.3107, 80.5081)
+         Hospital : District Trauma Hospital
+         Route    : 8.76 km  @ 80 km/h
+         ETA      : 6.6 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  139  |  Severity: High    |  Priority: 1
+         Patient  : (16.8127, 80.7692)
+         Hospital : Apollo Emergency Center
+         Route    : 8.90 km  @ 80 km/h
+         ETA      : 6.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   22  |  Severity: High    |  Priority: 1
+         Patient  : (16.4142, 80.4899)
+         Hospital : District Trauma Hospital
+         Route    : 10.16 km  @ 80 km/h
+         ETA      : 7.6 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   41  |  Severity: High    |  Priority: 1
+         Patient  : (16.7855, 81.0344)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 10.47 km  @ 80 km/h
+         ETA      : 7.9 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  138  |  Severity: High    |  Priority: 1
+         Patient  : (16.4074, 80.5225)
+         Hospital : District Trauma Hospital
+         Route    : 12.00 km  @ 80 km/h
+         ETA      : 9.0 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  183  |  Severity: High    |  Priority: 1
+         Patient  : (16.8065, 80.9215)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 12.55 km  @ 80 km/h
+         ETA      : 9.4 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   31  |  Severity: High    |  Priority: 1
+         Patient  : (16.7766, 80.9135)
+         Hospital : Apollo Emergency Center
+         Route    : 12.94 km  @ 80 km/h
+         ETA      : 9.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   44  |  Severity: High    |  Priority: 1
+         Patient  : (16.9431, 80.9797)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 13.75 km  @ 80 km/h
+         ETA      : 10.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  122  |  Severity: High    |  Priority: 1
+         Patient  : (16.4431, 80.4892)
+         Hospital : District Trauma Hospital
+         Route    : 14.05 km  @ 80 km/h
+         ETA      : 10.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   66  |  Severity: High    |  Priority: 1
+         Patient  : (16.7573, 80.9575)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 14.63 km  @ 80 km/h
+         ETA      : 11.0 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   17  |  Severity: High    |  Priority: 1
+         Patient  : (16.7361, 80.9316)
+         Hospital : Apollo Emergency Center
+         Route    : 16.44 km  @ 80 km/h
+         ETA      : 12.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   88  |  Severity: High    |  Priority: 1
+         Patient  : (16.7500, 81.0676)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 17.22 km  @ 80 km/h
+         ETA      : 12.9 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  124  |  Severity: High    |  Priority: 1
+         Patient  : (16.3710, 80.7259)
+         Hospital : Government General Hospital
+         Route    : 17.75 km  @ 80 km/h
+         ETA      : 13.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  173  |  Severity: High    |  Priority: 1
+         Patient  : (16.7658, 80.6919)
+         Hospital : Apollo Emergency Center
+         Route    : 17.78 km  @ 80 km/h
+         ETA      : 13.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID    5  |  Severity: High    |  Priority: 1
+         Patient  : (16.2212, 80.4790)
+         Hospital : District Trauma Hospital
+         Route    : 18.80 km  @ 80 km/h
+         ETA      : 14.1 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  181  |  Severity: High    |  Priority: 1
+         Patient  : (16.9041, 80.8002)
+         Hospital : Apollo Emergency Center
+         Route    : 18.86 km  @ 80 km/h
+         ETA      : 14.1 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  191  |  Severity: High    |  Priority: 1
+         Patient  : (16.3731, 80.7358)
+         Hospital : Government General Hospital
+         Route    : 18.74 km  @ 80 km/h
+         ETA      : 14.1 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID    4  |  Severity: High    |  Priority: 1
+         Patient  : (16.2238, 80.4968)
+         Hospital : District Trauma Hospital
+         Route    : 18.94 km  @ 80 km/h
+         ETA      : 14.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  157  |  Severity: High    |  Priority: 1
+         Patient  : (16.8679, 80.7233)
+         Hospital : Apollo Emergency Center
+         Route    : 18.96 km  @ 80 km/h
+         ETA      : 14.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  186  |  Severity: High    |  Priority: 1
+         Patient  : (16.6652, 80.7259)
+         Hospital : Apollo Emergency Center
+         Route    : 20.53 km  @ 80 km/h
+         ETA      : 15.4 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   33  |  Severity: High    |  Priority: 1
+         Patient  : (16.3265, 80.3029)
+         Hospital : District Trauma Hospital
+         Route    : 22.06 km  @ 80 km/h
+         ETA      : 16.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   45  |  Severity: High    |  Priority: 1
+         Patient  : (16.7704, 80.6591)
+         Hospital : Apollo Emergency Center
+         Route    : 22.28 km  @ 80 km/h
+         ETA      : 16.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  134  |  Severity: High    |  Priority: 1
+         Patient  : (16.3067, 80.7182)
+         Hospital : Government General Hospital
+         Route    : 23.60 km  @ 80 km/h
+         ETA      : 17.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  108  |  Severity: High    |  Priority: 1
+         Patient  : (16.7132, 80.6597)
+         Hospital : Apollo Emergency Center
+         Route    : 23.92 km  @ 80 km/h
+         ETA      : 17.9 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   93  |  Severity: High    |  Priority: 1
+         Patient  : (16.2077, 80.3677)
+         Hospital : District Trauma Hospital
+         Route    : 24.23 km  @ 80 km/h
+         ETA      : 18.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   10  |  Severity: High    |  Priority: 1
+         Patient  : (16.6830, 81.0264)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 24.42 km  @ 80 km/h
+         ETA      : 18.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   29  |  Severity: High    |  Priority: 1
+         Patient  : (16.6771, 80.6463)
+         Hospital : City General Hospital
+         Route    : 24.71 km  @ 80 km/h
+         ETA      : 18.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   42  |  Severity: High    |  Priority: 1
+         Patient  : (16.3027, 80.7278)
+         Hospital : Government General Hospital
+         Route    : 24.85 km  @ 80 km/h
+         ETA      : 18.6 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  120  |  Severity: High    |  Priority: 1
+         Patient  : (16.7319, 80.6412)
+         Hospital : Apollo Emergency Center
+         Route    : 25.52 km  @ 80 km/h
+         ETA      : 19.1 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   25  |  Severity: High    |  Priority: 1
+         Patient  : (16.6491, 80.5365)
+         Hospital : City General Hospital
+         Route    : 25.79 km  @ 80 km/h
+         ETA      : 19.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  200  |  Severity: High    |  Priority: 1
+         Patient  : (16.5934, 80.8193)
+         Hospital : Apollo Emergency Center
+         Route    : 26.25 km  @ 80 km/h
+         ETA      : 19.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID    6  |  Severity: High    |  Priority: 1
+         Patient  : (16.6360, 80.4984)
+         Hospital : City General Hospital
+         Route    : 27.96 km  @ 80 km/h
+         ETA      : 21.0 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  148  |  Severity: High    |  Priority: 1
+         Patient  : (16.6306, 80.9612)
+         Hospital : Apollo Emergency Center
+         Route    : 28.60 km  @ 80 km/h
+         ETA      : 21.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   68  |  Severity: High    |  Priority: 1
+         Patient  : (16.9750, 80.8213)
+         Hospital : Apollo Emergency Center
+         Route    : 28.91 km  @ 80 km/h
+         ETA      : 21.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  121  |  Severity: High    |  Priority: 1
+         Patient  : (16.6924, 80.5709)
+         Hospital : City General Hospital
+         Route    : 28.96 km  @ 80 km/h
+         ETA      : 21.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  162  |  Severity: High    |  Priority: 1
+         Patient  : (16.6512, 80.4962)
+         Hospital : City General Hospital
+         Route    : 29.69 km  @ 80 km/h
+         ETA      : 22.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   12  |  Severity: High    |  Priority: 1
+         Patient  : (16.6416, 81.0465)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 30.80 km  @ 80 km/h
+         ETA      : 23.1 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  180  |  Severity: High    |  Priority: 1
+         Patient  : (16.8383, 80.6063)
+         Hospital : Apollo Emergency Center
+         Route    : 30.95 km  @ 80 km/h
+         ETA      : 23.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   37  |  Severity: High    |  Priority: 1
+         Patient  : (16.6315, 81.0008)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 31.59 km  @ 80 km/h
+         ETA      : 23.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   94  |  Severity: High    |  Priority: 1
+         Patient  : (16.6365, 81.0511)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 31.66 km  @ 80 km/h
+         ETA      : 23.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  167  |  Severity: High    |  Priority: 1
+         Patient  : (16.3587, 80.8329)
+         Hospital : Government General Hospital
+         Route    : 31.78 km  @ 80 km/h
+         ETA      : 23.8 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  114  |  Severity: High    |  Priority: 1
+         Patient  : (16.6159, 81.0259)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 34.03 km  @ 80 km/h
+         ETA      : 25.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  125  |  Severity: High    |  Priority: 1
+         Patient  : (16.7271, 80.5554)
+         Hospital : City General Hospital
+         Route    : 34.41 km  @ 80 km/h
+         ETA      : 25.8 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   55  |  Severity: High    |  Priority: 1
+         Patient  : (16.5736, 80.9562)
+         Hospital : Apollo Emergency Center
+         Route    : 34.69 km  @ 80 km/h
+         ETA      : 26.0 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   83  |  Severity: High    |  Priority: 1
+         Patient  : (16.6893, 81.1885)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 34.93 km  @ 80 km/h
+         ETA      : 26.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  152  |  Severity: High    |  Priority: 1
+         Patient  : (16.6273, 81.1162)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 35.99 km  @ 80 km/h
+         ETA      : 27.0 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  175  |  Severity: High    |  Priority: 1
+         Patient  : (16.5719, 81.0432)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 40.64 km  @ 80 km/h
+         ETA      : 30.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  129  |  Severity: High    |  Priority: 1
+         Patient  : (16.5643, 81.0975)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 43.45 km  @ 80 km/h
+         ETA      : 32.6 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   18  |  Severity: High    |  Priority: 1
+         Patient  : (16.2571, 80.8715)
+         Hospital : Government General Hospital
+         Route    : 43.77 km  @ 80 km/h
+         ETA      : 32.8 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  145  |  Severity: High    |  Priority: 1
+         Patient  : (16.5116, 80.9928)
+         Hospital : Apollo Emergency Center
+         Route    : 44.97 km  @ 80 km/h
+         ETA      : 33.7 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID    2  |  Severity: High    |  Priority: 1
+         Patient  : (16.3786, 80.9628)
+         Hospital : City General Hospital
+         Route    : 47.38 km  @ 80 km/h
+         ETA      : 35.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  174  |  Severity: High    |  Priority: 1
+         Patient  : (16.9724, 80.5431)
+         Hospital : Apollo Emergency Center
+         Route    : 47.76 km  @ 80 km/h
+         ETA      : 35.8 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  163  |  Severity: High    |  Priority: 1
+         Patient  : (16.8135, 80.4510)
+         Hospital : Apollo Emergency Center
+         Route    : 51.37 km  @ 80 km/h
+         ETA      : 38.5 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  132  |  Severity: High    |  Priority: 1
+         Patient  : (16.3751, 81.0237)
+         Hospital : City General Hospital
+         Route    : 55.43 km  @ 80 km/h
+         ETA      : 41.6 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  168  |  Severity: High    |  Priority: 1
+         Patient  : (16.2815, 80.9952)
+         Hospital : Government General Hospital
+         Route    : 56.86 km  @ 80 km/h
+         ETA      : 42.6 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  117  |  Severity: High    |  Priority: 1
+         Patient  : (16.4511, 81.0632)
+         Hospital : Apollo Emergency Center
+         Route    : 57.68 km  @ 80 km/h
+         ETA      : 43.3 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   69  |  Severity: High    |  Priority: 1
+         Patient  : (16.7984, 80.3514)
+         Hospital : City General Hospital
+         Route    : 58.92 km  @ 80 km/h
+         ETA      : 44.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   82  |  Severity: High    |  Priority: 1
+         Patient  : (16.3262, 81.0504)
+         Hospital : City General Hospital
+         Route    : 61.57 km  @ 80 km/h
+         ETA      : 46.2 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  172  |  Severity: High    |  Priority: 1
+         Patient  : (16.2844, 81.1647)
+         Hospital : City General Hospital
+         Route    : 78.50 km  @ 80 km/h
+         ETA      : 58.9 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID  128  |  Severity: High    |  Priority: 1
+         Patient  : (16.2370, 81.1855)
+         Hospital : Government General Hospital
+         Route    : 83.75 km  @ 80 km/h
+         ETA      : 62.8 min
+         Assigned : Nearest Hospital
+----------------------------------------------------------------------
+  ID   92  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7930, 80.7965)
+         Hospital : Apollo Emergency Center
+         Route    : 4.17 km  @ 60 km/h
+         ETA      : 4.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  146  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8854, 80.9890)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 5.34 km  @ 60 km/h
+         ETA      : 5.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  170  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4778, 80.6855)
+         Hospital : City General Hospital
+         Route    : 6.62 km  @ 60 km/h
+         ETA      : 6.6 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  102  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8913, 81.0297)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 7.25 km  @ 60 km/h
+         ETA      : 7.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   95  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3185, 80.4147)
+         Hospital : District Trauma Hospital
+         Route    : 7.76 km  @ 60 km/h
+         ETA      : 7.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   39  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9030, 81.0485)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 10.18 km  @ 60 km/h
+         ETA      : 10.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  155  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4619, 80.7092)
+         Hospital : City General Hospital
+         Route    : 10.63 km  @ 60 km/h
+         ETA      : 10.6 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   87  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4254, 80.4896)
+         Hospital : District Trauma Hospital
+         Route    : 11.65 km  @ 60 km/h
+         ETA      : 11.7 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   65  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9412, 81.0066)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 13.21 km  @ 60 km/h
+         ETA      : 13.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   98  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8241, 81.0957)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 13.76 km  @ 60 km/h
+         ETA      : 13.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  136  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8520, 81.1028)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 14.22 km  @ 60 km/h
+         ETA      : 14.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   19  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3958, 80.7160)
+         Hospital : Government General Hospital
+         Route    : 14.77 km  @ 60 km/h
+         ETA      : 14.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   81  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9047, 81.0913)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 14.90 km  @ 60 km/h
+         ETA      : 14.9 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   74  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6756, 80.8574)
+         Hospital : Apollo Emergency Center
+         Route    : 15.27 km  @ 60 km/h
+         ETA      : 15.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  171  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6048, 80.6071)
+         Hospital : City General Hospital
+         Route    : 15.34 km  @ 60 km/h
+         ETA      : 15.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  112  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6850, 80.7603)
+         Hospital : Apollo Emergency Center
+         Route    : 15.41 km  @ 60 km/h
+         ETA      : 15.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  123  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7238, 80.7185)
+         Hospital : Apollo Emergency Center
+         Route    : 15.88 km  @ 60 km/h
+         ETA      : 15.9 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  140  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4197, 80.3697)
+         Hospital : District Trauma Hospital
+         Route    : 16.07 km  @ 60 km/h
+         ETA      : 16.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   35  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9301, 81.0835)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 16.35 km  @ 60 km/h
+         ETA      : 16.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  113  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3521, 80.3399)
+         Hospital : District Trauma Hospital
+         Route    : 16.66 km  @ 60 km/h
+         ETA      : 16.7 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   75  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6669, 80.7705)
+         Hospital : Apollo Emergency Center
+         Route    : 17.06 km  @ 60 km/h
+         ETA      : 17.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   58  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3522, 80.7038)
+         Hospital : Government General Hospital
+         Route    : 17.21 km  @ 60 km/h
+         ETA      : 17.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  197  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8982, 80.8167)
+         Hospital : Apollo Emergency Center
+         Route    : 17.81 km  @ 60 km/h
+         ETA      : 17.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   91  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4668, 80.4177)
+         Hospital : District Trauma Hospital
+         Route    : 17.87 km  @ 60 km/h
+         ETA      : 17.9 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  149  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.5906, 80.5456)
+         Hospital : City General Hospital
+         Route    : 18.71 km  @ 60 km/h
+         ETA      : 18.7 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   21  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3832, 80.3289)
+         Hospital : District Trauma Hospital
+         Route    : 18.81 km  @ 60 km/h
+         ETA      : 18.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  106  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2189, 80.4738)
+         Hospital : District Trauma Hospital
+         Route    : 19.05 km  @ 60 km/h
+         ETA      : 19.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  100  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9810, 81.0297)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 19.38 km  @ 60 km/h
+         ETA      : 19.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  165  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2865, 80.3231)
+         Hospital : District Trauma Hospital
+         Route    : 21.09 km  @ 60 km/h
+         ETA      : 21.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   64  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3317, 80.3019)
+         Hospital : District Trauma Hospital
+         Route    : 22.09 km  @ 60 km/h
+         ETA      : 22.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  195  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2364, 80.3491)
+         Hospital : District Trauma Hospital
+         Route    : 22.50 km  @ 60 km/h
+         ETA      : 22.5 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID    9  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2818, 80.6419)
+         Hospital : Government General Hospital
+         Route    : 23.07 km  @ 60 km/h
+         ETA      : 23.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  196  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9553, 80.8741)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 23.13 km  @ 60 km/h
+         ETA      : 23.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  130  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7747, 80.6456)
+         Hospital : Apollo Emergency Center
+         Route    : 24.14 km  @ 60 km/h
+         ETA      : 24.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  107  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8915, 81.1702)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 24.30 km  @ 60 km/h
+         ETA      : 24.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   63  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.5885, 80.4924)
+         Hospital : City General Hospital
+         Route    : 24.63 km  @ 60 km/h
+         ETA      : 24.6 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   52  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9484, 80.8139)
+         Hospital : Apollo Emergency Center
+         Route    : 25.08 km  @ 60 km/h
+         ETA      : 25.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   54  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2775, 80.6879)
+         Hospital : Government General Hospital
+         Route    : 25.31 km  @ 60 km/h
+         ETA      : 25.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  111  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6773, 80.6111)
+         Hospital : City General Hospital
+         Route    : 25.26 km  @ 60 km/h
+         ETA      : 25.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  118  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6057, 80.9002)
+         Hospital : Apollo Emergency Center
+         Route    : 26.87 km  @ 60 km/h
+         ETA      : 26.9 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  166  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7419, 81.1624)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 27.37 km  @ 60 km/h
+         ETA      : 27.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   36  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6061, 80.4790)
+         Hospital : City General Hospital
+         Route    : 27.51 km  @ 60 km/h
+         ETA      : 27.5 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  137  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.5567, 80.4432)
+         Hospital : City General Hospital
+         Route    : 29.30 km  @ 60 km/h
+         ETA      : 29.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   15  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8932, 80.6421)
+         Hospital : Apollo Emergency Center
+         Route    : 29.96 km  @ 60 km/h
+         ETA      : 30.0 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   32  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8149, 80.6062)
+         Hospital : Apollo Emergency Center
+         Route    : 30.14 km  @ 60 km/h
+         ETA      : 30.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  147  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2047, 80.6166)
+         Hospital : District Trauma Hospital
+         Route    : 30.22 km  @ 60 km/h
+         ETA      : 30.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  192  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9813, 80.7722)
+         Hospital : Apollo Emergency Center
+         Route    : 30.55 km  @ 60 km/h
+         ETA      : 30.6 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  135  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6764, 81.1550)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 33.02 km  @ 60 km/h
+         ETA      : 33.0 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   76  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7358, 80.5828)
+         Hospital : Apollo Emergency Center
+         Route    : 33.32 km  @ 60 km/h
+         ETA      : 33.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   23  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4517, 80.8899)
+         Hospital : City General Hospital
+         Route    : 34.44 km  @ 60 km/h
+         ETA      : 34.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  150  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.5111, 80.9020)
+         Hospital : City General Hospital
+         Route    : 35.21 km  @ 60 km/h
+         ETA      : 35.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  193  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8661, 80.5666)
+         Hospital : Apollo Emergency Center
+         Route    : 37.45 km  @ 60 km/h
+         ETA      : 37.5 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  188  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7623, 80.5438)
+         Hospital : Apollo Emergency Center
+         Route    : 38.27 km  @ 60 km/h
+         ETA      : 38.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  187  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.5404, 80.9713)
+         Hospital : Apollo Emergency Center
+         Route    : 39.86 km  @ 60 km/h
+         ETA      : 39.9 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   11  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.6290, 81.1758)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 40.16 km  @ 60 km/h
+         ETA      : 40.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   20  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7505, 80.4977)
+         Hospital : City General Hospital
+         Route    : 40.99 km  @ 60 km/h
+         ETA      : 41.0 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   77  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3047, 80.8810)
+         Hospital : Government General Hospital
+         Route    : 41.14 km  @ 60 km/h
+         ETA      : 41.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  185  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3773, 80.9226)
+         Hospital : City General Hospital
+         Route    : 42.39 km  @ 60 km/h
+         ETA      : 42.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  177  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9053, 80.5195)
+         Hospital : Apollo Emergency Center
+         Route    : 45.64 km  @ 60 km/h
+         ETA      : 45.6 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   67  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7747, 80.4393)
+         Hospital : City General Hospital
+         Route    : 48.39 km  @ 60 km/h
+         ETA      : 48.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  116  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.5450, 81.1540)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 48.97 km  @ 60 km/h
+         ETA      : 49.0 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  153  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7304, 80.3756)
+         Hospital : City General Hospital
+         Route    : 49.74 km  @ 60 km/h
+         ETA      : 49.7 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  182  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2685, 80.9481)
+         Hospital : Government General Hospital
+         Route    : 51.82 km  @ 60 km/h
+         ETA      : 51.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  154  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8935, 80.4636)
+         Hospital : Apollo Emergency Center
+         Route    : 52.20 km  @ 60 km/h
+         ETA      : 52.2 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   46  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4987, 81.1097)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 53.00 km  @ 60 km/h
+         ETA      : 53.0 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   16  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.8673, 80.4464)
+         Hospital : Apollo Emergency Center
+         Route    : 53.39 km  @ 60 km/h
+         ETA      : 53.4 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID    1  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7115, 80.3225)
+         Hospital : City General Hospital
+         Route    : 53.98 km  @ 60 km/h
+         ETA      : 54.0 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  143  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.7651, 80.3578)
+         Hospital : City General Hospital
+         Route    : 54.92 km  @ 60 km/h
+         ETA      : 54.9 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  104  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3779, 81.0349)
+         Hospital : City General Hospital
+         Route    : 56.76 km  @ 60 km/h
+         ETA      : 56.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   43  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4120, 81.0852)
+         Hospital : City General Hospital
+         Route    : 62.12 km  @ 60 km/h
+         ETA      : 62.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  109  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9514, 80.4038)
+         Hospital : Apollo Emergency Center
+         Route    : 62.97 km  @ 60 km/h
+         ETA      : 63.0 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID    3  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9137, 80.3782)
+         Hospital : Apollo Emergency Center
+         Route    : 64.33 km  @ 60 km/h
+         ETA      : 64.3 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  156  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.4226, 81.1561)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 65.46 km  @ 60 km/h
+         ETA      : 65.5 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   84  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2063, 81.0354)
+         Hospital : Government General Hospital
+         Route    : 66.80 km  @ 60 km/h
+         ETA      : 66.8 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   56  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.9873, 80.3886)
+         Hospital : Apollo Emergency Center
+         Route    : 67.10 km  @ 60 km/h
+         ETA      : 67.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID   85  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.2829, 81.0903)
+         Hospital : Government General Hospital
+         Route    : 69.07 km  @ 60 km/h
+         ETA      : 69.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  101  |  Severity: Medium  |  Priority: 2
+         Patient  : (16.3435, 81.1320)
+         Hospital : City General Hospital
+         Route    : 71.11 km  @ 60 km/h
+         ETA      : 71.1 min
+         Assigned : Available Ambulance
+----------------------------------------------------------------------
+  ID  119  |  Severity: Low     |  Priority: 3
+         Patient  : (16.7578, 80.7990)
+         Hospital : Apollo Emergency Center
+         Route    : 3.82 km  @ 40 km/h
+         ETA      : 5.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   53  |  Severity: Low     |  Priority: 3
+         Patient  : (16.8277, 81.0267)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 4.90 km  @ 40 km/h
+         ETA      : 7.4 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  189  |  Severity: Low     |  Priority: 3
+         Patient  : (16.2965, 80.4733)
+         Hospital : District Trauma Hospital
+         Route    : 7.95 km  @ 40 km/h
+         ETA      : 11.9 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   61  |  Severity: Low     |  Priority: 3
+         Patient  : (16.7217, 80.7865)
+         Hospital : Apollo Emergency Center
+         Route    : 8.99 km  @ 40 km/h
+         ETA      : 13.5 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   97  |  Severity: Low     |  Priority: 3
+         Patient  : (16.3681, 80.5246)
+         Hospital : District Trauma Hospital
+         Route    : 9.33 km  @ 40 km/h
+         ETA      : 14.0 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   60  |  Severity: Low     |  Priority: 3
+         Patient  : (16.8464, 81.0704)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 9.75 km  @ 40 km/h
+         ETA      : 14.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   86  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9118, 80.9682)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 9.96 km  @ 40 km/h
+         ETA      : 14.9 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   96  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9192, 81.0165)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 10.26 km  @ 40 km/h
+         ETA      : 15.4 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  164  |  Severity: Low     |  Priority: 3
+         Patient  : (16.7747, 81.0000)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 10.88 km  @ 40 km/h
+         ETA      : 16.3 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   79  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6969, 80.8067)
+         Hospital : Apollo Emergency Center
+         Route    : 11.44 km  @ 40 km/h
+         ETA      : 17.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   14  |  Severity: Low     |  Priority: 3
+         Patient  : (16.3823, 80.5604)
+         Hospital : Government General Hospital
+         Route    : 11.74 km  @ 40 km/h
+         ETA      : 17.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   59  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4228, 80.5248)
+         Hospital : Government General Hospital
+         Route    : 13.43 km  @ 40 km/h
+         ETA      : 20.1 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  176  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4578, 80.5209)
+         Hospital : Government General Hospital
+         Route    : 13.98 km  @ 40 km/h
+         ETA      : 21.0 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID    8  |  Severity: Low     |  Priority: 3
+         Patient  : (16.5381, 80.5501)
+         Hospital : City General Hospital
+         Route    : 14.33 km  @ 40 km/h
+         ETA      : 21.5 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  115  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9522, 80.9633)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 15.62 km  @ 40 km/h
+         ETA      : 23.4 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   47  |  Severity: Low     |  Priority: 3
+         Patient  : (16.3983, 80.3576)
+         Hospital : District Trauma Hospital
+         Route    : 15.83 km  @ 40 km/h
+         ETA      : 23.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   62  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9411, 81.0638)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 15.85 km  @ 40 km/h
+         ETA      : 23.8 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   24  |  Severity: Low     |  Priority: 3
+         Patient  : (16.5671, 80.5384)
+         Hospital : City General Hospital
+         Route    : 17.55 km  @ 40 km/h
+         ETA      : 26.3 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   38  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6792, 80.7397)
+         Hospital : Apollo Emergency Center
+         Route    : 17.76 km  @ 40 km/h
+         ETA      : 26.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   34  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4107, 80.7505)
+         Hospital : Government General Hospital
+         Route    : 18.58 km  @ 40 km/h
+         ETA      : 27.9 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   72  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6760, 80.9077)
+         Hospital : Apollo Emergency Center
+         Route    : 18.77 km  @ 40 km/h
+         ETA      : 28.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  144  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6341, 80.6742)
+         Hospital : City General Hospital
+         Route    : 18.84 km  @ 40 km/h
+         ETA      : 28.3 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   48  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6431, 80.8296)
+         Hospital : Apollo Emergency Center
+         Route    : 19.11 km  @ 40 km/h
+         ETA      : 28.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   99  |  Severity: Low     |  Priority: 3
+         Patient  : (16.7996, 81.1332)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 19.82 km  @ 40 km/h
+         ETA      : 29.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  151  |  Severity: Low     |  Priority: 3
+         Patient  : (16.3320, 80.7207)
+         Hospital : Government General Hospital
+         Route    : 20.95 km  @ 40 km/h
+         ETA      : 31.4 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   90  |  Severity: Low     |  Priority: 3
+         Patient  : (16.7074, 81.0464)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 21.59 km  @ 40 km/h
+         ETA      : 32.4 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   13  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6619, 80.9341)
+         Hospital : Apollo Emergency Center
+         Route    : 22.73 km  @ 40 km/h
+         ETA      : 34.1 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   80  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6301, 80.7553)
+         Hospital : Apollo Emergency Center
+         Route    : 22.78 km  @ 40 km/h
+         ETA      : 34.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  133  |  Severity: Low     |  Priority: 3
+         Patient  : (16.5716, 80.8017)
+         Hospital : City General Hospital
+         Route    : 23.30 km  @ 40 km/h
+         ETA      : 35.0 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   78  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9432, 81.1422)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 23.84 km  @ 40 km/h
+         ETA      : 35.8 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  198  |  Severity: Low     |  Priority: 3
+         Patient  : (16.5524, 80.4659)
+         Hospital : City General Hospital
+         Route    : 26.10 km  @ 40 km/h
+         ETA      : 39.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  178  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6883, 80.6411)
+         Hospital : City General Hospital
+         Route    : 26.34 km  @ 40 km/h
+         ETA      : 39.5 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  199  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9529, 80.7300)
+         Hospital : Apollo Emergency Center
+         Route    : 28.57 km  @ 40 km/h
+         ETA      : 42.9 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   26  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9183, 80.6595)
+         Hospital : Apollo Emergency Center
+         Route    : 30.37 km  @ 40 km/h
+         ETA      : 45.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  190  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6287, 80.9860)
+         Hospital : Apollo Emergency Center
+         Route    : 31.23 km  @ 40 km/h
+         ETA      : 46.8 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   70  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6023, 81.0674)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 37.00 km  @ 40 km/h
+         ETA      : 55.5 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  110  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6645, 81.1852)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 37.10 km  @ 40 km/h
+         ETA      : 55.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  184  |  Severity: Low     |  Priority: 3
+         Patient  : (16.5927, 81.0136)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 37.24 km  @ 40 km/h
+         ETA      : 55.9 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   27  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6076, 80.3818)
+         Hospital : District Trauma Hospital
+         Route    : 38.78 km  @ 40 km/h
+         ETA      : 58.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   51  |  Severity: Low     |  Priority: 3
+         Patient  : (16.7352, 80.4928)
+         Hospital : City General Hospital
+         Route    : 39.47 km  @ 40 km/h
+         ETA      : 59.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   30  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6233, 81.1740)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 40.67 km  @ 40 km/h
+         ETA      : 61.0 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  194  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4418, 80.9372)
+         Hospital : City General Hospital
+         Route    : 41.16 km  @ 40 km/h
+         ETA      : 61.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  131  |  Severity: Low     |  Priority: 3
+         Patient  : (16.3181, 80.9189)
+         Hospital : Government General Hospital
+         Route    : 45.04 km  @ 40 km/h
+         ETA      : 67.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  126  |  Severity: Low     |  Priority: 3
+         Patient  : (16.6954, 80.3840)
+         Hospital : City General Hospital
+         Route    : 45.67 km  @ 40 km/h
+         ETA      : 68.5 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  179  |  Severity: Low     |  Priority: 3
+         Patient  : (16.8808, 80.4637)
+         Hospital : Apollo Emergency Center
+         Route    : 51.62 km  @ 40 km/h
+         ETA      : 77.4 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  105  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4442, 81.0158)
+         Hospital : City General Hospital
+         Route    : 51.77 km  @ 40 km/h
+         ETA      : 77.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  127  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4483, 81.0259)
+         Hospital : City General Hospital
+         Route    : 53.05 km  @ 40 km/h
+         ETA      : 79.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  160  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9597, 80.4794)
+         Hospital : Apollo Emergency Center
+         Route    : 54.16 km  @ 40 km/h
+         ETA      : 81.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   49  |  Severity: Low     |  Priority: 3
+         Patient  : (16.7663, 80.3530)
+         Hospital : City General Hospital
+         Route    : 55.53 km  @ 40 km/h
+         ETA      : 83.3 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   57  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4714, 81.0755)
+         Hospital : Sri Lakshmi Hospital
+         Route    : 55.72 km  @ 40 km/h
+         ETA      : 83.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  103  |  Severity: Low     |  Priority: 3
+         Patient  : (16.8299, 80.3973)
+         Hospital : City General Hospital
+         Route    : 58.26 km  @ 40 km/h
+         ETA      : 87.4 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   50  |  Severity: Low     |  Priority: 3
+         Patient  : (16.8877, 80.3638)
+         Hospital : Apollo Emergency Center
+         Route    : 65.19 km  @ 40 km/h
+         ETA      : 97.8 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   89  |  Severity: Low     |  Priority: 3
+         Patient  : (16.4009, 81.1173)
+         Hospital : City General Hospital
+         Route    : 66.82 km  @ 40 km/h
+         ETA      : 100.2 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   71  |  Severity: Low     |  Priority: 3
+         Patient  : (16.9686, 80.3721)
+         Hospital : Apollo Emergency Center
+         Route    : 67.99 km  @ 40 km/h
+         ETA      : 102.0 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID    7  |  Severity: Low     |  Priority: 3
+         Patient  : (16.8475, 80.3058)
+         Hospital : City General Hospital
+         Route    : 68.41 km  @ 40 km/h
+         ETA      : 102.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   73  |  Severity: Low     |  Priority: 3
+         Patient  : (16.2959, 81.1013)
+         Hospital : City General Hospital
+         Route    : 69.82 km  @ 40 km/h
+         ETA      : 104.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID   40  |  Severity: Low     |  Priority: 3
+         Patient  : (16.2463, 81.0902)
+         Hospital : Government General Hospital
+         Route    : 70.98 km  @ 40 km/h
+         ETA      : 106.5 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  159  |  Severity: Low     |  Priority: 3
+         Patient  : (16.2549, 81.1616)
+         Hospital : Government General Hospital
+         Route    : 79.75 km  @ 40 km/h
+         ETA      : 119.6 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+  ID  158  |  Severity: Low     |  Priority: 3
+         Patient  : (16.2417, 81.1567)
+         Hospital : Government General Hospital
+         Route    : 79.78 km  @ 40 km/h
+         ETA      : 119.7 min
+         Assigned : Waiting Queue
+----------------------------------------------------------------------
+
+END OF REPORT
